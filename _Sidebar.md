@@ -1,5 +1,5 @@
 - [Strange Library](http://github.com/vandalk/StrangeLibrary/wiki/)
-  - [Estrutura do Escoria](http://github.com/vandalk/StrangeLibrary/wiki/estrutura)
+  - [Estrutura do Escoria](http://github.com/vandalk/StrangeLibrary/wiki/Estrutura-do-Escoria)
   - [Planejamento](http://github.com/vandalk/StrangeLibrary/wiki/planejamento)
   - [Botando a mão na massa](http://github.com/vandalk/StrangeLibrary/wiki/mao-na-massa)
     - [Quebrando em Partes](http://github.com/vandalk/StrangeLibrary/wiki/parte-a-parte)
