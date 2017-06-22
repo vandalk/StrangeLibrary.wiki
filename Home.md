@@ -7,5 +7,5 @@ Apesar de ser uma boa fonte de informações, e uma fonte oficial, achei o manua
 
 A idéia é fazer apenas uma cena, com base nessa ilustração da [Mariana Marangoni](https://www.behance.net/marangonimari)!
 
-[Image of a room with a dimensional being sleeping and a girl trying to wake it up. The image is a mock up of a point and click game with a menu and inventory visible.](https://github.com/vandalk/StrangeLibrary/blob/master/MariArt/2ee15048939129.58a60444f1f9e.jpg)
+![Image of a room with a dimensional being sleeping and a girl trying to wake it up. The image is a mock up of a point and click game with a menu and inventory visible.](https://github.com/vandalk/StrangeLibrary/blob/master/MariArt/2ee15048939129.58a60444f1f9e.jpg)
 *O uso dessa ilustração para esse projeto de aprendizado foi autorizado pela ilustradora.
