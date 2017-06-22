@@ -1,4 +1,3 @@
-## Estrutura do Escoria
 O Escoria funciona como um projeto padrão de jogo Point & Click no Godot, para você copiar, abrir e começar a customizar.
 
 --- Explicar aqui a Estrutura de Pastas do Escoria ---
