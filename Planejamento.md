@@ -14,7 +14,7 @@ O Planejamento do projeto foi feito em cima dessa imagem. A partir dela eu tinha
   - alguns papéis
   - uma planta
   - um colar
-  - 
+  - uma vitrola
 
 O plano é fazer um "Point & Click em primeira pessoa", então os dois personagens seriam NPCs para o jogador interagir. 
 
